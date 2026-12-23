@@ -87,7 +87,18 @@ python main.py
 
 The program saves plots in `outputs/` and displays them.
 
-## 6. Project structure
+## 6. Verified example run
+
+The default configuration was executed successfully with Python. It reported:
+
+- Specific energy: `E = 0.95625225`
+- Specific angular momentum: `L = 3.77964473`
+- Schwarzschild radius: `r_s = 2`
+- ISCO radius: `r_ISCO = 6`
+
+The run generates `outputs/orbit_comparison.png` and `outputs/radial_motion.png` on your machine. See [outputs/RESULTS.md](outputs/RESULTS.md) for the run summary.
+
+## 7. Project structure
 
 ```text
 .
@@ -103,7 +114,7 @@ The program saves plots in `outputs/` and displays them.
     └── (generated figures)
 ```
 
-## 7. Exercises and questions
+## 8. Exercises and questions
 
 1. **Derivation:** Starting from the Schwarzschild metric and geodesic Lagrangian, derive the conserved quantities \(E\) and \(L\).
 2. **Circular orbits:** Derive the expression for \(L_c\) and show that stable circular orbits require \(r_c>6\).
@@ -112,7 +123,7 @@ The program saves plots in `outputs/` and displays them.
 5. **Precession:** Measure the angle between successive periapsis passages and compare it with the Newtonian prediction.
 6. **Interpretation:** Explain why a relativistic orbit does not generally close into a fixed ellipse.
 
-## 8. Assumptions and limitations
+## 9. Assumptions and limitations
 
 - The black hole is non-rotating and uncharged.
 - The particle is a test particle: its mass and gravitational field do not alter the spacetime geometry.
@@ -120,13 +131,13 @@ The program saves plots in `outputs/` and displays them.
 - Radiation reaction, accretion, and quantum effects are ignored.
 - Schwarzschild coordinates are singular at the event horizon \(r=2\). The numerical example remains outside the horizon.
 
-## 9. References
+## 10. References
 
 - S. Carroll, *Spacetime and Geometry: An Introduction to General Relativity*, Addison-Wesley.
 - B. Schutz, *A First Course in General Relativity*, Cambridge University Press.
 - Sean M. Carroll, lecture notes: https://arxiv.org/abs/gr-qc/9712019
 
-## 10. License
+## 11. License
 
 This project is distributed under the MIT License; see [LICENSE](LICENSE).
 
